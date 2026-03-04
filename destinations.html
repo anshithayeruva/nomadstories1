@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Destinations</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f6f8fb;
+color:#222;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+border-bottom:1px solid #eee;
+}
+
+.navbar nav a{
+margin-left:20px;
+text-decoration:none;
+color:#333;
+}
+
+.logo{
+font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+padding:40px 8%;
+}
+
+.showcase{
+height:380px;
+border-radius:12px;
+overflow:hidden;
+}
+
+.showcase iframe{
+width:100%;
+height:100%;
+border:0;
+}
+
+/* GRID */
+
+.section{
+padding:30px 8%;
+}
+
+.dest-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 3px 10px rgba(0,0,0,0.05);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card-content{
+padding:15px;
+}
+
+.card-content h3{
+margin-bottom:5px;
+}
+
+.card-content p{
+font-size:14px;
+color:gray;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.dest-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:600px){
+
+.dest-grid{
+grid-template-columns:1fr;
+}
+
+.navbar{
+flex-direction:column;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">NomadStories</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="stories.html">Stories</a>
+<a href="destinations.html">Destinations</a>
+<a href="tips.html">Tips</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Explore Destinations</h1>
+<p>Find your next journey around the world.</p>
+
+<div class="showcase">
+
+<iframe
+src="https://maps.google.com/maps?q=earth&t=&z=2&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Europe</h2>
+
+<div class="dest-grid">
+
+<div class="card">
+<img src="https://picsum.photos/400/200?1">
+<div class="card-content">
+<h3>Switzerland</h3>
+<p>Beautiful alpine mountains.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/200?2">
+<div class="card-content">
+<h3>Italy</h3>
+<p>Historic cities and culture.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/200?3">
+<div class="card-content">
+<h3>Greece</h3>
+<p>Island sunsets and beaches.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/200?4">
+<div class="card-content">
+<h3>Iceland</h3>
+<p>Glaciers and landscapes.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Africa</h2>
+
+<div class="dest-grid">
+
+<div class="card">
+<img src="https://picsum.photos/400/200?5">
+<div class="card-content">
+<h3>Kenya</h3>
+<p>Safari wildlife.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/200?6">
+<div class="card-content">
+<h3>Morocco</h3>
+<p>Deserts and souks.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/200?7">
+<div class="card-content">
+<h3>Egypt</h3>
+<p>Pyramids and history.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/id/237/400/200">
+<div class="card-content">
+<h3>South Africa</h3>
+<p>Wildlife and safari landscapes.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Americas</h2>
+
+<div class="dest-grid">
+
+<div class="card">
+<img src="https://picsum.photos/400/200?8">
+<div class="card-content">
+<h3>USA</h3>
+<p>National parks and cities.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/200?9">
+<div class="card-content">
+<h3>Canada</h3>
+<p>Mountains and lakes.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/200?10">
+<div class="card-content">
+<h3>Brazil</h3>
+<p>Tropical culture.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/200?11">
+<div class="card-content">
+<h3>Peru</h3>
+<p>Machu Picchu history.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Oceania</h2>
+
+<div class="dest-grid">
+
+<div class="card">
+<img src="https://picsum.photos/id/1069/400/200">
+<div class="card-content">
+<h3>Australia</h3>
+<p>Coastal landmarks and cities.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/200?12">
+<div class="card-content">
+<h3>New Zealand</h3>
+<p>Fjords and mountains.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/200?13">
+<div class="card-content">
+<h3>Fiji</h3>
+<p>Tropical island paradise.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Antarctica</h2>
+
+<div class="dest-grid">
+
+<div class="card">
+<img src="https://picsum.photos/400/200?14">
+<div class="card-content">
+<h3>Antarctica Peninsula</h3>
+<p>Ice landscapes.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/id/1011/400/200">
+<div class="card-content">
+<h3>Ross Sea</h3>
+<p>Frozen Antarctic waters.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/id/1022/400/200">
+<div class="card-content">
+<h3>Mount Erebus</h3>
+<p>Volcanic mountain in Antarctica.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>

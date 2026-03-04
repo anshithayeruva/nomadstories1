@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NomadStories</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+    *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#f7f7f7;
+color:#222;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 6%;
+background:white;
+border-bottom:1px solid #eee;
+flex-wrap:wrap;
+}
+
+nav a{
+margin:0 12px;
+text-decoration:none;
+color:#333;
+font-size:14px;
+}
+
+.nav-right{
+display:flex;
+gap:10px;
+}
+
+.nav-right input{
+padding:8px 14px;
+border-radius:20px;
+border:1px solid #ddd;
+}
+
+.signin{
+background:#2f80ed;
+border:none;
+padding:8px 16px;
+border-radius:20px;
+color:white;
+}
+
+
+
+/* HERO */
+
+.hero{
+height:90vh;
+
+background:
+linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:64px;
+}
+
+.hero span{
+font-style:italic;
+}
+
+.hero p{
+margin-top:15px;
+font-size:16px;
+}
+
+.search-box{
+margin-top:25px;
+}
+
+.search-box input{
+padding:15px;
+width:260px;
+border:none;
+border-radius:30px;
+}
+
+.search-box button{
+padding:15px 20px;
+border:none;
+background:#2f80ed;
+color:white;
+border-radius:30px;
+margin-left:8px;
+}
+
+
+
+/* ABOUT */
+
+.about{
+text-align:center;
+padding:80px 20px;
+max-width:700px;
+margin:auto;
+}
+
+.about h5{
+color:#2f80ed;
+letter-spacing:2px;
+font-size:12px;
+}
+
+.about h2{
+font-family:'Playfair Display',serif;
+font-size:40px;
+margin:10px 0;
+}
+
+.about p{
+color:#666;
+}
+
+
+
+/* DESTINATIONS */
+
+.destinations{
+padding:60px 6%;
+}
+
+.destinations-row{
+display:flex;
+gap:40px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.place{
+text-align:center;
+}
+
+.place img{
+width:90px;
+height:90px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:8px;
+}
+
+
+
+/* STORIES */
+
+.stories{
+padding:60px 6%;
+}
+
+.story-grid{
+display:grid;
+grid-template-columns:2fr 1fr 1fr;
+grid-template-rows:220px 220px;
+gap:20px;
+}
+
+.story{
+position:relative;
+overflow:hidden;
+border-radius:12px;
+}
+
+.story img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:0.4s;
+}
+
+.story:hover img{
+transform:scale(1.1);
+}
+
+.story h3{
+position:absolute;
+bottom:15px;
+left:15px;
+color:white;
+font-size:16px;
+}
+
+.large{
+grid-row:span 2;
+}
+
+
+
+/* NEWSLETTER */
+
+.newsletter{
+background:#2f80ed;
+padding:80px 20px;
+display:flex;
+justify-content:center;
+}
+
+.newsletter-box{
+background:white;
+padding:50px;
+border-radius:15px;
+text-align:center;
+max-width:700px;
+width:100%;
+}
+
+.newsletter-form{
+margin-top:20px;
+}
+
+.newsletter input{
+padding:12px;
+border-radius:20px;
+border:1px solid #ddd;
+width:220px;
+}
+
+.newsletter button{
+padding:12px 20px;
+border:none;
+background:#2f80ed;
+color:white;
+border-radius:20px;
+margin-left:10px;
+}
+
+
+
+/* FOOTER */
+
+footer{
+background:#08152c;
+color:white;
+padding:60px 6%;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:40px;
+}
+
+footer p{
+color:#bbb;
+font-size:14px;
+margin-top:6px;
+}
+
+
+
+/* TABLET */
+
+@media(max-width:900px){
+
+.story-grid{
+grid-template-columns:1fr 1fr;
+grid-template-rows:auto;
+}
+
+.large{
+grid-row:auto;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+.navbar{
+flex-direction:column;
+gap:10px;
+}
+
+.destinations-row{
+justify-content:center;
+}
+
+.story-grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+.search-box input{
+width:180px;
+}
+
+.footer-grid{
+grid-template-columns:1fr 1fr;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+
+<header class="navbar">
+
+<div class="logo">NomadStories</div>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="stories.html">Stories</a>
+    <a href="destinations.html">Explore Destinations</a>
+    <a href="tips.html">Tips</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="nav-right">
+<input type="text" placeholder="Search adventures">
+<button class="signin">Sign In</button>
+</div>
+
+</header>
+
+
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Share Your Journey,<br><span>Inspire the World</span></h1>
+
+<p>A curated collection of captivating travel stories,
+stunning photography, and essential nomad tips.</p>
+
+<div class="search-box">
+<input type="text" placeholder="Where do you want to go?">
+<button>Explore Stories</button>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="about">
+
+<u><h5>ABOUT THIS BLOG</h5></u>
+
+<h2>For those who love to wander.</h2>
+
+<p>
+NomadStories is more than just a travel blog.
+It's a global community of dreamers and explorers
+sharing experiences from around the world.
+</p>
+
+</section>
+
+
+
+<section class="destinations">
+
+<h2>Trending Destinations</h2>
+
+<div class="destinations-row">
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=300">
+<p>Bali</p>
+<span>Indonesia</span>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c?w=300">
+<p>Kyoto</p>
+<span>Japan</span>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=300">
+<p>Venice</p>
+<span>Italy</span>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1505678261036-a3fcc5e884ee?w=300">
+<p>Machu Picchu</p>
+<span>Peru</span>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=300">
+<p>Paris</p>
+<span>France</span>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="stories">
+
+<h2>Featured Stories</h2>
+
+<div class="story-grid">
+
+
+<div class="story large">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200">
+<h3>Finding Silence in the Heart of the Dolomites</h3>
+</div>
+
+
+<div class="story">
+<img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?w=800">
+<h3>The Colors of Agra</h3>
+</div>
+
+
+<div class="story">
+<img src="https://images.unsplash.com/photo-1580651315530-69c8e0026377?w=800">
+<h3>Shades of Blue in Chefchaouen</h3>
+</div>
+
+
+<div class="story">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800">
+<h3>Street Food Secrets of Bangkok</h3>
+</div>
+
+
+<div class="story">
+<img src="https://images.unsplash.com/photo-1483347756197-71ef80e95f73?w=800">
+<h3>Chasing Auroras in Iceland</h3>
+</div>
+
+
+<div class="story">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800">
+<h3>The Atlantic Road Journey</h3>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="newsletter">
+
+<div class="newsletter-box">
+
+<h2>Get stories in your inbox</h2>
+
+<p>Join 50,000+ fellow nomads receiving monthly travel inspiration.</p>
+
+<div class="newsletter-form">
+<input type="email" placeholder="Your email address">
+<button>Subscribe</button>
+</div>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<h3>NomadStories</h3>
+<p>Capturing the magic of travel.</p>
+</div>
+
+<div>
+<h4>Quick Links</h4>
+<p>Home</p>
+<p>Stories</p>
+<p>Destinations</p>
+</div>
+
+<div>
+<h4>Resources</h4>
+<p>Privacy Policy</p>
+<p>Terms</p>
+</div>
+
+<div>
+<h4>Contact</h4>
+<p>hello@nomadstories.com</p>
+</div>
+
+</div>
+
+</footer>
+
+</body>
+</html>

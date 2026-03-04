@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Stories</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f5f7fa;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+border-bottom:1px solid #eee;
+flex-wrap:wrap;
+}
+
+.navbar nav{
+display:flex;
+flex-wrap:wrap;
+}
+
+.navbar nav a{
+margin-left:20px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+
+/* HEADER */
+
+.page-header{
+padding:40px 8%;
+}
+
+.page-header h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.page-header p{
+color:#555;
+max-width:600px;
+}
+
+
+/* STORIES */
+
+.stories{
+padding:40px 8%;
+display:flex;
+flex-direction:column;
+gap:40px;
+}
+
+.story{
+display:grid;
+grid-template-columns:350px 1fr;
+gap:25px;
+align-items:center;
+}
+
+.story img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.category{
+color:#2f80ed;
+font-size:14px;
+}
+
+.story a{
+color:#2f80ed;
+text-decoration:none;
+font-weight:500;
+}
+
+.story a:hover{
+text-decoration:underline;
+}
+
+
+/* STORY PAGE (FULL ARTICLE) */
+
+.story-page{
+padding:50px 15%;
+}
+
+.story-page img{
+width:100%;
+border-radius:10px;
+margin:20px 0;
+}
+
+.meta{
+color:gray;
+margin-bottom:20px;
+}
+
+
+/* TABLET */
+
+@media(max-width:900px){
+
+.story{
+grid-template-columns:250px 1fr;
+}
+
+.story img{
+height:180px;
+}
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+.navbar{
+flex-direction:column;
+align-items:flex-start;
+gap:10px;
+}
+
+.navbar nav a{
+margin-left:0;
+margin-right:15px;
+}
+
+.page-header h1{
+font-size:32px;
+}
+
+.story{
+grid-template-columns:1fr;
+}
+
+.story img{
+height:220px;
+}
+
+.stories{
+gap:30px;
+}
+
+}
+
+
+/* VERY SMALL PHONES */
+
+@media(max-width:400px){
+
+.page-header h1{
+font-size:26px;
+}
+
+.story img{
+height:180px;
+}
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+<header class="navbar">
+
+<h2>NomadStories</h2>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="stories.html">Stories</a>
+<a href="destinations.html">Explore destinations</a>
+<a href="tips.html">Tips</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="page-header">
+<h1>Travel Stories</h1>
+<p>Authentic journeys and real-life experiences shared by our community of global nomads.</p>
+</section>
+
+
+<section class="stories">
+
+
+<div class="story">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+
+<div>
+<span class="category">Adventure • Oct 24, 2023</span>
+
+<h2>Finding Peace in the High Peaks of the Himalayas</h2>
+
+<p>
+Last month, I embarked on a journey that changed my perspective on solitude.
+The Annapurna Circuit isn’t just a physical challenge; it’s a spiritual reset…
+</p>
+
+<a href="story1.html">Read More →</a>
+
+</div>
+
+</div>
+
+
+
+<div class="story">
+
+<img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da">
+
+<div>
+<span class="category">Foodie • Oct 20, 2023</span>
+
+<h2>A Culinary Deep Dive into the Souks of Marrakech</h2>
+
+<p>
+Beyond vibrant colors and intricate lanterns lies the true heart of Marrakech:
+its food. From steaming bowls of harira to fragrant lamb tagines…
+</p>
+
+<a href="story2.html">Read More →</a>
+
+</div>
+
+</div>
+
+
+
+<div class="story">
+
+<img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98">
+
+<div>
+<span class="category">Solo Travel • Oct 15, 2023</span>
+
+<h2>The Guide to Van Life on a Shoestring Budget</h2>
+
+<p>
+Six months ago, I sold everything and bought a used van. Many think van life
+is expensive, but I traveled through four countries without draining my savings…
+</p>
+
+<a href="story3.html">Read More →</a>
+
+</div>
+
+</div>
+
+
+
+<div class="story">
+
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+
+<div>
+<span class="category">Solo Travel • Sept 30, 2023</span>
+
+<h2>Chasing Sunsets in Santorini</h2>
+
+<p>
+Whitewashed buildings, blue domes, and sunsets that feel unreal.
+Santorini isn’t just a destination — it’s a mood…
+</p>
+
+<a href="story4.html">Read More →</a>
+
+</div>
+
+</div>
+
+
+
+<div class="story">
+
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+
+<div>
+<span class="category">Sustainable • Sept 15, 2023</span>
+
+<h2>Sustainable Travel: Exploring Bali Mindfully</h2>
+
+<p>
+Bali is more than beaches and nightlife. It’s where culture,
+spirituality, and sustainability meet in beautiful harmony…
+</p>
+
+<a href="story5.html">Read More →</a>
+
+</div>
+
+</div>
+
+
+</section>
+
+</body>
+</html>
